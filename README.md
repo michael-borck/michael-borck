@@ -44,13 +44,13 @@ University lecturer, maker, and occasional sky-watcher. I build educational tool
 [🎲 Pick a random repository](https://borck.dev/random/)
 
 <!-- FEATURED:START -->
-### [lectern](https://github.com/michael-borck/lectern)
+### [gh-toolkit](https://github.com/michael-borck/gh-toolkit)
 
-Lectern enables developers to build and manage documentation sites using modular components and a flexible content structure.
+Manages GitHub repositories through CLI commands for categorisation, health checking, topic tagging, and portfolio organisation using LLM-powered automation.
 
-`JavaScript` · `documentation-generator` · `static-site-builder` · `web-app`
+`Python` · ⭐ 4 · `ai` · `cli` · `education` · `github-api` · `portfolio-management`
 
-[Explore the repository →](https://github.com/michael-borck/lectern)
+[Explore the repository →](https://github.com/michael-borck/gh-toolkit)
 <!-- FEATURED:END -->
 
 ## 📍 Now
