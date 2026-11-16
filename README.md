@@ -44,13 +44,13 @@ University lecturer, maker, and occasional sky-watcher. I build educational tool
 [🎲 Pick a random repository](https://borck.dev/random/)
 
 <!-- FEATURED:START -->
-### [gh-toolkit](https://github.com/michael-borck/gh-toolkit)
+### [study-buddy](https://github.com/michael-borck/study-buddy)
 
-Manages GitHub repositories through CLI commands for categorisation, health checking, topic tagging, and portfolio organisation using LLM-powered automation.
+Provides an offline AI tutoring application built with Electron that runs locally on your computer using Ollama or Llama models, ensuring complete privacy without requiring internet connectivity.
 
-`Python` · ⭐ 4 · `ai` · `cli` · `education` · `github-api` · `portfolio-management`
+`TypeScript` · ⭐ 23 · `ai` · `ai-tutor` · `desktop-app` · `education` · `llama`
 
-[Explore the repository →](https://github.com/michael-borck/gh-toolkit)
+[Explore the repository →](https://github.com/michael-borck/study-buddy)
 <!-- FEATURED:END -->
 
 ## 📍 Now
