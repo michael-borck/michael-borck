@@ -44,13 +44,13 @@ University lecturer, maker, and occasional sky-watcher. I build educational tool
 [🎲 Pick a random repository](https://borck.dev/random/)
 
 <!-- FEATURED:START -->
-### [study-buddy](https://github.com/michael-borck/study-buddy)
+### [lesson-loom](https://github.com/michael-borck/lesson-loom)
 
-Provides an offline AI tutoring application built with Electron that runs locally on your computer using Ollama or Llama models, ensuring complete privacy without requiring internet connectivity.
+AI-assisted lesson plan generator — upload teaching material, pick a pedagogical framework, generate and refine structured lesson plans. Static SPA, bring-your-own Anthropic API key.
 
-`TypeScript` · ⭐ 23 · `ai` · `ai-tutor` · `desktop-app` · `education` · `llama`
+`TypeScript` · ⭐ 1 · `ai` · `education` · `lesson-planning` · `pedagogical-framework` · `web-app`
 
-[Explore the repository →](https://github.com/michael-borck/study-buddy)
+[Explore the repository →](https://github.com/michael-borck/lesson-loom)
 <!-- FEATURED:END -->
 
 ## 📍 Now
