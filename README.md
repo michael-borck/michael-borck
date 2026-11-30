@@ -44,13 +44,13 @@ University lecturer, maker, and occasional sky-watcher. I build educational tool
 [🎲 Pick a random repository](https://borck.dev/random/)
 
 <!-- FEATURED:START -->
-### [lesson-loom](https://github.com/michael-borck/lesson-loom)
+### [career-compass](https://github.com/michael-borck/career-compass)
 
-AI-assisted lesson plan generator — upload teaching material, pick a pedagogical framework, generate and refine structured lesson plans. Static SPA, bring-your-own Anthropic API key.
+Provides AI-powered career guidance and resume analysis through a privacy-first desktop application that processes data locally without sending information to external servers.
 
-`TypeScript` · ⭐ 1 · `ai` · `education` · `lesson-planning` · `pedagogical-framework` · `web-app`
+`TypeScript` · `ai` · `ai-powered` · `career-guidance` · `desktop-app` · `education`
 
-[Explore the repository →](https://github.com/michael-borck/lesson-loom)
+[Explore the repository →](https://github.com/michael-borck/career-compass)
 <!-- FEATURED:END -->
 
 ## 📍 Now
