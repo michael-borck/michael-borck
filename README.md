@@ -44,13 +44,13 @@ University lecturer, maker, and occasional sky-watcher. I build educational tool
 [🎲 Pick a random repository](https://borck.dev/random/)
 
 <!-- FEATURED:START -->
-### [career-compass](https://github.com/michael-borck/career-compass)
+### [ethical-hacking-docker-labs](https://github.com/michael-borck/ethical-hacking-docker-labs)
 
-Provides AI-powered career guidance and resume analysis through a privacy-first desktop application that processes data locally without sending information to external servers.
+Provides containerised ethical hacking labs using Docker and Docker Compose for hands-on cybersecurity training, penetration testing, and vulnerability assessment practice.
 
-`TypeScript` · `ai` · `ai-powered` · `career-guidance` · `desktop-app` · `education`
+`Shell` · ⭐ 4 · `cybersecurity` · `cybersecurity-training` · `docker-compose` · `hacking-tools` · `kali-linux`
 
-[Explore the repository →](https://github.com/michael-borck/career-compass)
+[Explore the repository →](https://github.com/michael-borck/ethical-hacking-docker-labs)
 <!-- FEATURED:END -->
 
 ## 📍 Now
