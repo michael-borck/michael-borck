@@ -44,13 +44,13 @@ University lecturer, maker, and occasional sky-watcher. I build educational tool
 [🎲 Pick a random repository](https://borck.dev/random/)
 
 <!-- FEATURED:START -->
-### [ethical-hacking-docker-labs](https://github.com/michael-borck/ethical-hacking-docker-labs)
+### [netsim](https://github.com/michael-borck/netsim)
 
-Provides containerised ethical hacking labs using Docker and Docker Compose for hands-on cybersecurity training, penetration testing, and vulnerability assessment practice.
+Browser-based network simulator for teaching — real Linux syntax (iproute2, nftables, dig, curl), guided labs, zero install, no backend
 
-`Shell` · ⭐ 4 · `cybersecurity` · `cybersecurity-training` · `docker-compose` · `hacking-tools` · `kali-linux`
+`TypeScript` · ⭐ 17 · `cybersecurity` · `education` · `firewall` · `iptables` · `linux`
 
-[Explore the repository →](https://github.com/michael-borck/ethical-hacking-docker-labs)
+[Explore the repository →](https://github.com/michael-borck/netsim)
 <!-- FEATURED:END -->
 
 ## 📍 Now
