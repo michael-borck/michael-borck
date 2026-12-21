@@ -44,13 +44,13 @@ University lecturer, maker, and occasional sky-watcher. I build educational tool
 [🎲 Pick a random repository](https://borck.dev/random/)
 
 <!-- FEATURED:START -->
-### [netsim](https://github.com/michael-borck/netsim)
+### [lectern](https://github.com/michael-borck/lectern)
 
-Browser-based network simulator for teaching — real Linux syntax (iproute2, nftables, dig, curl), guided labs, zero install, no backend
+Lectern enables developers to build and manage documentation sites using modular components and a flexible content structure.
 
-`TypeScript` · ⭐ 17 · `cybersecurity` · `education` · `firewall` · `iptables` · `linux`
+`JavaScript` · `documentation-generator` · `static-site-builder` · `web-app`
 
-[Explore the repository →](https://github.com/michael-borck/netsim)
+[Explore the repository →](https://github.com/michael-borck/lectern)
 <!-- FEATURED:END -->
 
 ## 📍 Now
